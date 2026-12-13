@@ -157,7 +157,7 @@ footer{text-align:center;font-weight:700;color:var(--abu);margin-top:24px;font-s
 </div>
 
 <script>
-const AVAILABLE_QUESTIONS = [4, 5, 6, 7, 8]; // Tambahkan nomor soal baru di sini setiap kali file VENUS-soal-xx.html baru selesai dibuat, misal: [4, 5, 6, 7, 8, 14]
+const AVAILABLE_QUESTIONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]; // Tambahkan nomor soal baru di sini setiap kali file VENUS-soal-xx.html baru selesai dibuat, misal: [4, 5, 6, 7, 8, 14]
 
 /* ===== DATA: sesuai Summary_Pengelompokan_40_Soal_VENUS.pdf ===== */
 const BAB = [
@@ -332,7 +332,7 @@ if(img.complete && !img.naturalWidth) ganti();
 
 /* ===== MULAI ===== */
 muat(); gambar(); segarkan();
-BAB.forEach(([,,,no],i) => atur($(`#bab${i+1}`), no.some(siap)));
+BAB.forEach((_,i) => atur($(`#bab${i+1}`), i < 3)); // 3 bab pertama terbuka agar halaman tidak terlalu panjang
 
 $("#daftar").addEventListener("click", e => {
  const kepala = e.target.closest(".kepala");
