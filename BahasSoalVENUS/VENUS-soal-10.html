@@ -4,7 +4,18 @@
 nav{display:flex;gap:8px;justify-content:center;padding:10px;background:linear-gradient(135deg,#6C2BD9,#9333EA)}
 nav button{flex:1;max-width:220px;border:0;border-radius:99px;padding:13px 6px;font:600 16px Fredoka,sans-serif;background:#ffffff2e;color:#fff;cursor:pointer}
 nav button[aria-selected=true]{background:#FDE047;color:#4C1D95}
-iframe{flex:1;width:100%;border:0;min-height:0}iframe[hidden]{display:none}</style></head><body>
+iframe{flex:1;width:100%;border:0;min-height:0}iframe[hidden]{display:none}</style><style id="vn-css">
+#vn{display:flex;gap:6px;align-items:center;justify-content:center;padding:8px;background:#fff;border-bottom:3px solid #FDE047}
+#vn a,#vn button{font:600 14px Fredoka,sans-serif;text-decoration:none;border:0;border-radius:99px;padding:10px 14px;background:#F1EBFF;color:#4C1D95;cursor:pointer;white-space:nowrap}
+#vn .home{background:#6C2BD9;color:#fff}#vn .mid{background:#FDE047}#vn a[aria-disabled=true]{opacity:.35;pointer-events:none}
+#vn-menu{position:fixed;inset:0;z-index:50;background:#2E1A55b0;display:flex;align-items:flex-start;justify-content:center;padding:14px}#vn-menu[hidden]{display:none}
+#vn-menu>div{background:#fff;border-radius:24px;width:100%;max-width:640px;max-height:100%;overflow:auto;padding:16px;font-family:Fredoka,sans-serif;color:#2E1A55}
+#vn-menu h2{font-size:20px;display:flex;justify-content:space-between;align-items:center}#vn-menu h2 button{border:0;background:#F1EBFF;border-radius:99px;width:38px;height:38px;font-size:18px;cursor:pointer}
+#vn-menu h3{font-size:13px;margin:14px 0 6px}#vn-menu .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+#vn-menu .g a{display:block;text-decoration:none;color:#2E1A55;border-radius:14px;padding:9px 11px;font-size:13px;font-weight:500;border:2px solid transparent}#vn-menu .g a.on{border-color:#6C2BD9}
+#vn-menu small{display:block;font-size:11px;color:#6B5B95}
+@media(max-width:430px){#vn a,#vn button{padding:9px 10px;font-size:13px}#vn .home span{display:none}}
+</style></head><body><!--vn--><div id="vn"><a class="home" href="index.html" aria-label="Kembali ke Beranda">🏠 <span>Beranda</span></a><a data-to="9" href="VENUS-soal-09.html" aria-label="Soal sebelumnya">◀ 09</a><button class="mid" id="vn-buka" aria-haspopup="dialog">☰ Soal 10 / 40</button><a data-to="11" href="VENUS-soal-11.html" aria-label="Soal berikutnya">11 ▶</a></div><div id="vn-menu" hidden role="dialog" aria-label="Daftar soal"><div></div></div><!--/vn-->
 <nav role="tablist"><button role="tab">🔎 Bahas Soal</button><button role="tab">📘 Materi</button><button role="tab">🎯 Quiz</button></nav>
 <iframe title="Bahas Soal" hidden></iframe><iframe title="Materi" hidden></iframe><iframe title="Quiz" hidden></iframe>
 <script>
@@ -12,4 +23,20 @@ const HAL=["<!DOCTYPE html><html lang=\"id\"><head><meta charset=\"utf-8\"><meta
 const T=[...document.querySelectorAll('nav button')],F=[...document.querySelectorAll('iframe')];
 function buka(i){T.forEach((t,j)=>t.setAttribute('aria-selected',i===j));F.forEach((f,j)=>f.hidden=i!==j);if(!F[i].srcdoc)F[i].srcdoc=HAL[i];}
 T.forEach((t,i)=>t.onclick=()=>buka(i));buka(0);
-</script></body></html>
+</script><script id="vn-js">(()=>{const D={"top": {"1": "Hewan Omnivora", "2": "Kenampakan Perairan: Danau", "3": "Fungsi Gigi Taring", "4": "Sungai Bersih, Bebas Banjir", "5": "Manfaat Bendungan", "6": "Vegetatif Alami", "7": "Bagian Daun", "8": "Perkecambahan Biji", "9": "Tulang Daun Sejajar", "10": "Banjir di Dataran Tinggi", "11": "Fungsi Batang", "12": "Energi Angin", "13": "Gaya Gravitasi Bumi", "14": "Gaya Elastis (Pegas)", "15": "Hutan Lindung", "16": "Gaya Gesek pada Rem", "17": "Pengembunan", "18": "Alat Mulut Serangga", "19": "Energi Cahaya pada Lampu", "20": "Lilin yang Dibakar", "21": "Adaptasi terhadap Suhu", "22": "Gaya Tarik", "23": "Mahkota Bunga", "24": "Penguapan", "25": "Hewan Bertelur (Ovipar)", "26": "Konduktor Panas", "27": "Gaya Mengubah Bentuk", "28": "Jungkat-jungkit sebagai Tuas", "29": "Lebah dan Penyerbukan", "30": "Katrol Tetap", "31": "Peran Hewan Pemangsa", "32": "Kalor dan Penguapan Air", "33": "Roda Berporos", "34": "Guna Pesawat Sederhana", "35": "Embun di Kaca Jendela", "36": "Autotomi pada Kadal", "37": "Memperlambat Es Mencair", "38": "Kentang dan Umbi Batang", "39": "Akar Napas Bakau", "40": "Pupil Mata"}, "kat": [{"n": "Penyerbukan & Perkembangbiakan Tumbuhan", "soft": "#FFE4F1", "ink": "#DB2777", "q": [6, 8, 23, 29, 38]}, {"n": "Gaya dan Gerak Benda", "soft": "#FFEDD5", "ink": "#EA580C", "q": [16]}, {"n": "Jenis Gaya Sehari-hari", "soft": "#FEE2E2", "ink": "#DC2626", "q": [13, 14, 22, 27]}, {"n": "Pemanfaatan Hewan", "soft": "#FEF3C7", "ink": "#B45309", "q": [1, 3, 18, 31]}, {"n": "Bagian Tumbuhan & Fungsinya", "soft": "#DCFCE7", "ink": "#15803D", "q": [7, 9, 11]}, {"n": "Bentuk & Perubahan Energi", "soft": "#CFFAFE", "ink": "#0E7490", "q": [12]}, {"n": "Energi Listrik", "soft": "#FEF9C3", "ink": "#A16207", "q": [5, 19]}, {"n": "Energi Kimia, Panas, Cahaya & Gerak", "soft": "#FFEDD5", "ink": "#C2410C", "q": [26]}, {"n": "Pemanasan Global & Lingkungan", "soft": "#D1FAE5", "ink": "#047857", "q": [4, 10, 15]}, {"n": "Adaptasi Tumbuhan", "soft": "#ECFCCB", "ink": "#4D7C0F", "q": [39]}, {"n": "Kalor, Pemuaian & Wujud Benda", "soft": "#FFE4E6", "ink": "#BE123C", "q": [17, 20, 24, 32, 35, 37]}, {"n": "Kenampakan Alam & Perairan", "soft": "#DBEAFE", "ink": "#1D4ED8", "q": [2]}, {"n": "Adaptasi Hewan", "soft": "#FFF1D6", "ink": "#92400E", "q": [21, 36]}, {"n": "Perkembangbiakan Hewan", "soft": "#FEF3C7", "ink": "#A16207", "q": [25]}, {"n": "Pesawat Sederhana", "soft": "#E0E7FF", "ink": "#4338CA", "q": [28, 30, 33, 34]}, {"n": "Sistem Indra Manusia", "soft": "#F3E8FF", "ink": "#7E22CE", "q": [40]}]},N=10;function baca(){try{return JSON.parse(localStorage.getItem('venus-skor'))||{}}catch(e){return {}}}
+function bintang(s){return s===undefined?'':s>=90?'⭐⭐⭐':s>=70?'⭐⭐':'⭐'}
+const p2=n=>String(n).padStart(2,'0'),url=n=>'VENUS-soal-'+p2(n)+'.html';
+const M=document.getElementById('vn-menu'),tabs=[...document.querySelectorAll('nav [role=tab]')],F=[...document.querySelectorAll('iframe')],nama=['bahas','materi','quiz'];
+const awal=nama.indexOf(location.hash.slice(1));if(awal>0)tabs[awal].click();
+tabs.forEach((t,i)=>t.addEventListener('click',()=>{history.replaceState(null,'','#'+nama[i]);}));
+document.querySelectorAll('#vn a[data-to]').forEach(a=>a.addEventListener('click',()=>{a.href=url(+a.dataset.to)+location.hash}));
+function menu(){const s=baca();M.firstElementChild.innerHTML='<h2>Pilih Soal <button aria-label="Tutup">✕</button></h2>'+D.kat.map(k=>'<h3 style="color:'+k.ink+'">'+k.n+'</h3><div class="g">'+k.q.map(q=>'<a class="'+(q===N?'on':'')+'" style="background:'+k.soft+'" href="'+url(q)+'">'+p2(q)+' · '+D.top[q]+'<small>'+(bintang(s[q])||'Belum dikerjakan')+'</small></a>').join('')+'</div>').join('');
+M.hidden=false;M.querySelector('button').onclick=()=>M.hidden=true;M.querySelector('a.on').scrollIntoView({block:'center'});}
+document.getElementById('vn-buka').onclick=menu;M.onclick=e=>{if(e.target===M)M.hidden=true};addEventListener('keydown',e=>{if(e.key==='Escape')M.hidden=true});
+// simpan skor kuis dan tawarkan soal lain yang sekategori
+setInterval(()=>{const d=F[2].contentDocument;if(!d)return;const h=d.querySelector('#hasil .score');if(!h||h.dataset.vn)return;h.dataset.vn=1;
+const sk=+h.querySelector('.n').textContent,s=baca();s[N]=Math.max(sk,s[N]||0);try{localStorage.setItem('venus-skor',JSON.stringify(s))}catch(e){}
+const k=D.kat.find(k=>k.q.includes(N)),lain=k.q.filter(q=>q!==N),go=(href,t)=>'<a class="btn alt" style="display:inline-block;text-decoration:none;margin:4px" target="_top" href="'+href+'">'+t+'</a>';
+const base=location.href.split('#')[0].replace(/[^/]*$/,'');
+h.insertAdjacentHTML('beforeend','<div style="margin-top:12px"><p>Skor terbaik: <b>'+s[N]+'</b> '+bintang(s[N])+'</p>'+(N<40?go(base+url(N+1),'Lanjut Soal '+p2(N+1)+' ▶'):'')+lain.map(q=>go(base+url(q),'Sekategori: '+p2(q))).join('')+go(base+'index.html','🏠 Beranda')+'</div>');},600);
+})();</script></body></html>
